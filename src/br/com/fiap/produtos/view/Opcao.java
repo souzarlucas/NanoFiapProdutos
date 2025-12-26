@@ -1,0 +1,10 @@
+package br.com.fiap.produtos.view;
+
+public enum Opcao {
+    CADASTRAR_CATEGORIA,
+    CADASTRAR_PRODUTO,
+    ALTERAR_PRODUTO,
+    CONSULTAR_PRODUTO_POR_ID,
+    CONSULTAR_PRODUTO_POR_CATEGORIA,
+    ENCERRAR_SISTEMA
+}
